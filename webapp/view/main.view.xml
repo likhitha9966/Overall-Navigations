@@ -1,0 +1,32 @@
+<mvc:View xmlns:core="sap.ui.core" controllerName="project2.controller.main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="Task">
+    <content>
+    <VBox id="_IDGenVBox" >
+    <Title id="_IDGenTitle" text="Introduction"></Title>
+    <Text id="_IDGenText1" text="I'm kavuri Likhitha from chilakaluripet.I'm pursuing B.tech final year in chalapathi institute of engineering and technology in the stream of computer science and engineering.Today I am going to learn sap ui5 elements and fundamentals" class="sapUiSmallMarginTop" wrapping="true"></Text>
+    <Title id="_IDGenTitle1" text="Registration Form" class="sapUiSmallMarginTop"></Title>
+    <Input id="nameInput" class="sapUiSmallMarginTop" placeholder="Enter your name"/>
+    <Input id="emailInput" class="sapUiSmallMarginTop" placeholder="Enter your mail" type="Email"/>
+    <Input id="passwordInput" class="sapUiSmallMarginTop" placeholder="Enter your password" type="Password"/>
+    <Text id="_IDGenText" text="Select Your Gender:" class="sapUiSmallMarginTop"/>
+    <RadioButtonGroup id="_IDGenRadioButtonGroup" columns="3">
+    <RadioButton id="_IDGenRadioButton" text="Female"></RadioButton>
+    <RadioButton id="_IDGenRadioButton1" text="Male"></RadioButton>
+    <RadioButton id="_IDGenRadioButton2" text="Others"></RadioButton>
+    </RadioButtonGroup>
+    <Text id="_IDGenText2" text="Select Your Country" class="sapUiSmallMarginTop"></Text>
+    <Select id="CountrySelection" class="sapUiSmallMarginTop">
+    <items>
+    <core:Item id="_IDGenItem" text="India" key="IN" xmlns:core="sap.ui.core"></core:Item>
+    <core:Item id="_IDGenItem2" text="China" key="CH"></core:Item>
+    <core:Item id="_IDGenItem3" text="Australia" key="AUS"></core:Item>
+    </items>
+    </Select>
+    <CheckBox id="_IDGenCheckBox" text="I agree the terms and conditions" class="sapUiSmallMarginTop"></CheckBox>
+    <Button id="_IDGenButton" text="Next Page" press="onNavigate" class="sapUiSmallMarginTop"></Button>
+    </VBox>
+    </content>
+    </Page>
+</mvc:View>

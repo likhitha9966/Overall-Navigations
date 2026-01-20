@@ -1,0 +1,38 @@
+<mvc:View xmlns:core="sap.ui.core" controllerName="project2.controller.nav1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page1" title="Navigation">
+    <content>
+    <VBox id="_IDGenVBox1" >
+    <Title id="_IDGenTitle2" text="Movie Industry Form"></Title>
+    <Text id="_IDGenText4" text="Welcome to Movie Industry" class="sapUiSmallMarginTop"></Text>
+    <Input id="nameInput1" placeholder="Enter your name" class="sapuiSmallMarginTop"/>
+    <Text id="_IDGenText3" text="Select favourite hero" class="sapUiSmallMarginTop"/>
+    <RadioButtonGroup id="_IDGenRadioButtonGroup1" class="sapuiSmallMarginTop" columns="4">
+    <RadioButton id="_IDGenRadioButton4" text="NTR"></RadioButton>
+    <RadioButton id="_IDGenRadioButton5" text="RamCharan"></RadioButton>
+    <RadioButton id="_IDGenRadioButton6" text="Nani"></RadioButton>
+    <RadioButton id="_IDGenRadioButton7" text="Akhil"></RadioButton>
+    </RadioButtonGroup>  
+    <Text id="_IDGenText5" text="Select favourite heroine" class="sapUiSmallMarginTop"/>
+    <RadioButtonGroup id="_IDGenRadioButtonGroup2" class="sapuiSmallMarginTop" columns="4">
+    <RadioButton id="_IDGenRadioButton8" text="Samantha"></RadioButton>
+    <RadioButton id="_IDGenRadioButton9" text="Kajal"></RadioButton>
+    <RadioButton id="_IDGenRadioButton10" text="Sai Pallavi"></RadioButton>
+    <RadioButton id="_IDGenRadioButton11" text="Nivetha"></RadioButton>
+    </RadioButtonGroup>
+    <Text id="_IDGenText6" text="Combination movies" class="sapUiSmallMarginTop"/>
+    <Select id="combinationmovies" class="sapUiSmallMarginTop">
+    <items>
+    <core:Item id="_IDGenItem1" text="1" xmlns:core="sap.ui.core"></core:Item>
+    <core:Item id="_IDGenItem4" text="2" xmlns:core="sap.ui.core"></core:Item>
+    <core:Item id="_IDGenItem5" text="3" xmlns:core="sap.ui.core"></core:Item>
+    <core:Item id="_IDGenItem6" text="0" xmlns:core="sap.ui.core"></core:Item>
+    </items>
+    </Select>
+    <Button id="_IDGenButton1" text="Next" press="onNav1"></Button>
+    <Button id="1" text="Previous page" press="onNavBack"/>
+    </VBox>
+    </content>
+    </Page>
+</mvc:View>

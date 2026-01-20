@@ -1,0 +1,18 @@
+<mvc:View xmlns:core="sap.ui.core" controllerName="project2.controller.nav2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page2" title="Navigation1">
+    <content>
+    <VBox id="_IDGenVBox2" >
+    <Title id="_IDGenTitle3" text="Final Page" class="sapUiSmallMarginTop"/>
+    <Text id="_IDGenText7" text="Are you enjoying this page" class="sapUiSmallMarginTop"/>
+    <RadioButtonGroup id="_IDGenRadioButtonGroup3" columns="2">
+    <RadioButton id="_IDGenRadioButton12" text="Yes"></RadioButton>
+    <RadioButton id="_IDGenRadioButton13" text="No"></RadioButton>
+    </RadioButtonGroup>
+    <Button id="_IDGenButton2" text="submit" press="onsubmit"/>
+    <Button id="_IDGenButton4" text="Previous page" press="onNavBack1"/>
+    </VBox>
+    </content>
+    </Page>
+</mvc:View>
